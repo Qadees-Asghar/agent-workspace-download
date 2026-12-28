@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Privacy Policy, Agent Workspace</title><link rel="icon" type="image/png" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0f10);--side:light-dark(#f4f4f5,#161617);--ink:light-dark(#1a1a1c,#ececee);--soft:light-dark(#5b5b63,#a8a8b0);--line:light-dark(#dedee3,#2d2d31);--accent:light-dark(#0b7a53,#5fd3a2);--on:light-dark(#fff,#04251a);--shine:linear-gradient(120deg,light-dark(#0b7a53,#6fdcae),light-dark(#0c7f60,#56cdb0));--warn:light-dark(#fcf4e1,#2c2618)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0}h1,h2{letter-spacing:-.02em;line-height:1.1;font-weight:650;text-wrap:balance}h1{font-size:clamp(36px,5.4vw,60px)}h2{font-size:clamp(27px,3.2vw,38px)}h3{font-size:18px;font-weight:650}
+p{max-width:66ch;text-wrap:pretty}a{color:var(--accent);text-underline-offset:3px}.soft{color:var(--soft)}small,.small{font-size:15px}img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1120px;margin:auto;display:grid;gap:36px}.alt{background:var(--side)}
+.top{padding-top:clamp(28px,4vw,48px);padding-bottom:0;background:radial-gradient(760px 480px at 50% 12%,light-dark(#0b7a5318,#5fd3a224),transparent 72%);position:relative;overflow:hidden}
+.end{position:relative;overflow:hidden}
+.bubbles{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+.bubbles i{position:absolute;bottom:-6%;border-radius:50%;background:radial-gradient(circle at 34% 30%,light-dark(#ffffffd9,#ffffff8c),light-dark(#0b7a5366,#5fd3a24d) 68%,transparent);box-shadow:inset 0 0 4px light-dark(#0b7a5333,#5fd3a233);opacity:0;animation:rise var(--t,10s) linear var(--d,0s) infinite}
+@keyframes rise{0%{bottom:-6%;opacity:0;transform:translateX(0) scale(.5)}12%{opacity:.5}50%{transform:translateX(9px) scale(1)}86%{opacity:.4}100%{bottom:104%;opacity:0;transform:translateX(-7px) scale(1.12)}}
+.top .in{justify-items:center;text-align:center;gap:20px}.octo{width:220px;height:220px;margin:-14px 0 -20px}.end .octo{width:132px;height:132px;margin:0 0 -10px -14px}.top p{text-wrap:balance}.lead{font-size:clamp(18px,2vw,21px);color:var(--soft);max-width:44ch}
+.get{display:inline-flex;align-items:center;min-height:54px;padding:12px 32px;border-radius:999px;background:var(--shine);color:var(--on);font-weight:650;font-size:18px;text-decoration:none;transition:box-shadow .2s,transform .2s}.get:hover{box-shadow:0 8px 28px light-dark(#0b7a5344,#5fd3a244);transform:translateY(-1px)}.get:focus-visible{border-radius:999px}
+.shot{margin-top:20px;width:100%}.shot img{width:100%;border:1px solid var(--line);border-bottom:0;border-radius:18px 18px 0 0;box-shadow:0 -10px 70px light-dark(#0b7a5322,#5fd3a21f)}figcaption{font-size:15px;color:var(--soft);padding:14px 0;text-align:center}
+.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.flow li{display:grid;gap:8px;align-content:start;border-top:2px solid var(--accent);padding-top:16px}.flow p{color:var(--soft);font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}.two>:first-child{display:grid;gap:14px}
+dl{display:grid}dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}dl div:last-child{border-bottom:1px solid var(--line)}dt{font-weight:650}
+ol.steps{padding-left:26px;display:grid;gap:14px}ol.steps li{padding-left:8px}ol.steps li::marker{color:var(--accent);font-weight:650}
+.note{background:var(--warn);border-radius:16px;padding:18px 22px;font-size:16px}code{font:14px/1.5 ui-monospace,"Cascadia Mono",Consolas,monospace;overflow-wrap:anywhere}
+.end .in{justify-items:start;gap:18px}footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(--soft);font-size:15px}footer p{max-width:1120px;margin:auto}
+@media(max-width:860px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr);gap:24px}dl div{grid-template-columns:minmax(0,1fr)}.shot{width:min(100%,360px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.bubbles{display:none}}
+.agree{display:flex;gap:10px;align-items:start;text-align:left;padding:8px 14px;border-radius:14px}.agree input{width:20px;height:20px;margin:4px 0 0;flex:none;accent-color:var(--accent)}.agree.ask{outline:2px solid var(--accent);outline-offset:2px}.legal .in{max-width:760px;gap:14px}.legal h2{font-size:22px;margin-top:18px}.legal ul{padding-left:22px;display:grid;gap:6px}
+</style></head><body><main class="band legal"><div class="in"><p><a href="index.html">Back to Agent Workspace</a></p><h1>Privacy Policy</h1><p class="soft small">Version 1, 2026-12-28</p>
+<p>This policy explains what Agent Workspace does with your data. mark-52-Ax548 ("we") is responsible for it. Contact: mydedsec.ctos@gmail.com.</p>
+<h2>The short version</h2>
+<p>Your projects, chats and AI keys stay on your own computer, unless you share a project. We do not show ads, sell data, or put tracking in the app.</p>
+<h2>What stays on your computer</h2>
+<ul><li>Your projects, chats, tasks and settings.</li>
+<li>Your AI keys and sign-ins. We never receive them.</li>
+</ul>
+<p>Anyone who can use your Windows account may be able to read them, so lock your computer.</p>
+<h2>What is stored online</h2>
+<ul><li>Your account: your name, email address and profile picture from Google, and technical records of sign-ins that Google keeps, such as the IP address.</li>
+<li>Your profile: your username, whether others may invite you, a fingerprint of your email address so that people who know the full address can find you, and which version of these policies you agreed to and when.</li>
+<li>Shared projects: the files of the last version you sent, tasks, results, chat messages, invitations, the usernames of the members, and which agents each member uses.</li>
+</ul>
+<p>This is stored with Google Firebase. Google may store it outside your country.</p>
+<h2>Why we use it</h2>
+<p>To sign you in, to let people find and invite you, to run the projects you share, to keep the service safe, and to show that you agreed to these policies. We use it because it is needed for the service you asked for, for our interest in keeping it safe, and because the law can require it.</p>
+<h2>Who can see it</h2>
+<ul><li>The members of a shared project see everything in that project from the moment they were invited. They can keep copies.</li>
+<li>People who know your exact username or full email address can see that you use Agent Workspace, and your username.</li>
+<li>We can technically read shared projects in the database. We do so only to fix a problem, to stop misuse, or when the law requires it.</li>
+<li>Google stores the data for us.</li>
+</ul>
+<p>We do not give it to anyone else unless the law requires it.</p>
+<h2>AI services</h2>
+<p>When you use an agent, the files it reads and your messages go straight from your computer to the company behind that agent, under your own account or key. If you use the microphone, the recording goes to the AI service that writes it down, or to the speech service of your browser. Their privacy policies apply. Some free plans let the company use what you send, and people may read it.</p>
+<p>If you use a private GitHub repository for a team, GitHub stores what the team shares.</p>
+<h2>How long we keep it</h2>
+<ul><li>Shared projects: until the owner stops sharing. Then the online copy is deleted.</li>
+<li>What you wrote in someone else's project: until its owner stops sharing, even if you leave.</li>
+<li>Your account and profile: until you delete your account.</li>
+</ul>
+<p>Google may keep backup copies and technical records a little longer.</p>
+<h2>Your choices and rights</h2>
+<ul><li>Stop sharing, leave a project, or switch off invitations at any time.</li>
+<li>Delete your account under General settings, Account. Stop sharing or leave your shared projects first.</li>
+<li>Ask us for a copy of your data, a correction, or deletion. Depending on where you live, you may have more rights, and you can complain to your data protection authority.</li>
+</ul>
+<h2>Safety</h2>
+<p>Data is sent encrypted, and rules on Google's servers limit who can read each project. No system is completely safe, so do not share passwords or sensitive personal data. If we learn of a leak that affects you, we will tell you as the law requires.</p>
+<h2>Children</h2>
+<p>Agent Workspace is not for people under 16. If you think a child has an account, contact us and we will delete it.</p>
+<h2>Changes</h2>
+<p>If we change this policy in an important way, the app asks you to agree again before you continue.</p></div></main></body></html>

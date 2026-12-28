@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Terms of Use, Agent Workspace</title><link rel="icon" type="image/png" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0f10);--side:light-dark(#f4f4f5,#161617);--ink:light-dark(#1a1a1c,#ececee);--soft:light-dark(#5b5b63,#a8a8b0);--line:light-dark(#dedee3,#2d2d31);--accent:light-dark(#0b7a53,#5fd3a2);--on:light-dark(#fff,#04251a);--shine:linear-gradient(120deg,light-dark(#0b7a53,#6fdcae),light-dark(#0c7f60,#56cdb0));--warn:light-dark(#fcf4e1,#2c2618)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0}h1,h2{letter-spacing:-.02em;line-height:1.1;font-weight:650;text-wrap:balance}h1{font-size:clamp(36px,5.4vw,60px)}h2{font-size:clamp(27px,3.2vw,38px)}h3{font-size:18px;font-weight:650}
+p{max-width:66ch;text-wrap:pretty}a{color:var(--accent);text-underline-offset:3px}.soft{color:var(--soft)}small,.small{font-size:15px}img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1120px;margin:auto;display:grid;gap:36px}.alt{background:var(--side)}
+.top{padding-top:clamp(28px,4vw,48px);padding-bottom:0;background:radial-gradient(760px 480px at 50% 12%,light-dark(#0b7a5318,#5fd3a224),transparent 72%);position:relative;overflow:hidden}
+.end{position:relative;overflow:hidden}
+.bubbles{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+.bubbles i{position:absolute;bottom:-6%;border-radius:50%;background:radial-gradient(circle at 34% 30%,light-dark(#ffffffd9,#ffffff8c),light-dark(#0b7a5366,#5fd3a24d) 68%,transparent);box-shadow:inset 0 0 4px light-dark(#0b7a5333,#5fd3a233);opacity:0;animation:rise var(--t,10s) linear var(--d,0s) infinite}
+@keyframes rise{0%{bottom:-6%;opacity:0;transform:translateX(0) scale(.5)}12%{opacity:.5}50%{transform:translateX(9px) scale(1)}86%{opacity:.4}100%{bottom:104%;opacity:0;transform:translateX(-7px) scale(1.12)}}
+.top .in{justify-items:center;text-align:center;gap:20px}.octo{width:220px;height:220px;margin:-14px 0 -20px}.end .octo{width:132px;height:132px;margin:0 0 -10px -14px}.top p{text-wrap:balance}.lead{font-size:clamp(18px,2vw,21px);color:var(--soft);max-width:44ch}
+.get{display:inline-flex;align-items:center;min-height:54px;padding:12px 32px;border-radius:999px;background:var(--shine);color:var(--on);font-weight:650;font-size:18px;text-decoration:none;transition:box-shadow .2s,transform .2s}.get:hover{box-shadow:0 8px 28px light-dark(#0b7a5344,#5fd3a244);transform:translateY(-1px)}.get:focus-visible{border-radius:999px}
+.shot{margin-top:20px;width:100%}.shot img{width:100%;border:1px solid var(--line);border-bottom:0;border-radius:18px 18px 0 0;box-shadow:0 -10px 70px light-dark(#0b7a5322,#5fd3a21f)}figcaption{font-size:15px;color:var(--soft);padding:14px 0;text-align:center}
+.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.flow li{display:grid;gap:8px;align-content:start;border-top:2px solid var(--accent);padding-top:16px}.flow p{color:var(--soft);font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}.two>:first-child{display:grid;gap:14px}
+dl{display:grid}dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}dl div:last-child{border-bottom:1px solid var(--line)}dt{font-weight:650}
+ol.steps{padding-left:26px;display:grid;gap:14px}ol.steps li{padding-left:8px}ol.steps li::marker{color:var(--accent);font-weight:650}
+.note{background:var(--warn);border-radius:16px;padding:18px 22px;font-size:16px}code{font:14px/1.5 ui-monospace,"Cascadia Mono",Consolas,monospace;overflow-wrap:anywhere}
+.end .in{justify-items:start;gap:18px}footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(--soft);font-size:15px}footer p{max-width:1120px;margin:auto}
+@media(max-width:860px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr);gap:24px}dl div{grid-template-columns:minmax(0,1fr)}.shot{width:min(100%,360px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.bubbles{display:none}}
+.agree{display:flex;gap:10px;align-items:start;text-align:left;padding:8px 14px;border-radius:14px}.agree input{width:20px;height:20px;margin:4px 0 0;flex:none;accent-color:var(--accent)}.agree.ask{outline:2px solid var(--accent);outline-offset:2px}.legal .in{max-width:760px;gap:14px}.legal h2{font-size:22px;margin-top:18px}.legal ul{padding-left:22px;display:grid;gap:6px}
+</style></head><body><main class="band legal"><div class="in"><p><a href="index.html">Back to Agent Workspace</a></p><h1>Terms of Use</h1><p class="soft small">Version 1, 2026-12-28</p>
+<p>These terms are an agreement between you and mark-52-Ax548 ("we"). They cover the Agent Workspace app, its website and its shared projects. If you do not agree, do not install or use it.</p>
+<h2>Who may use it</h2>
+<p>You must be at least 16 years old and allowed to make this agreement. If you use it for a company, you confirm that you may agree for that company.</p>
+<h2>Your content</h2>
+<p>Your projects, messages and files stay yours. You let us store and pass on shared projects only so that the people you invite can work on them. You confirm that you have the right to use and share what you put in.</p>
+<h2>What you are responsible for</h2>
+<ul><li>Choosing a safe folder. Do not use Agent Workspace with passwords, customer data, health or payment data, private documents, or anything you cannot afford to lose.</li>
+<li>Keeping your own backup in another place.</li>
+<li>Reading changes before you merge them, and testing them before you rely on them.</li>
+<li>Inviting only people you trust. They can keep copies of the files, even after you remove them.</li>
+<li>Accepting only projects from people you trust. Running a project's tests runs its code on your computer.</li>
+<li>Keeping your computer, Google account and AI keys safe.</li>
+<li>Following the rules of each AI service you connect, and paying what it charges you. Some personal plans do not allow work for other people.</li>
+</ul>
+<h2>What is not allowed</h2>
+<ul><li>Breaking the law, or using someone else's work or data without permission.</li>
+<li>Attacking, overloading or getting around the limits or protection of the app, its database or other people's computers.</li>
+<li>Harmful software, or tricking people into joining a project.</li>
+<li>Selling, renting or publishing copies of the app, or taking it apart to copy it, unless the law gives you that right.</li>
+</ul>
+<h2>The app</h2>
+<p>We give you a personal right to install and use the app. It cannot be passed on, and it ends when these terms end. All other rights in the app stay with us. Other software inside it keeps its own licence.</p>
+<h2>AI can be wrong</h2>
+<p>AI agents are run by other companies or on your own computer. What they write can be wrong, unsafe, or similar to someone else's work. It is not professional advice. You decide what to use.</p>
+<h2>No guarantee</h2>
+<p>This is an early version. As far as the law allows, we provide it "as is", without any guarantee that it always works, has no errors, keeps your data, or suits your purpose.</p>
+<h2>Our liability</h2>
+<p>As far as the law allows, we are not responsible for lost or leaked data, lost profit or work, costs from AI services, what AI agents or other users do, or other indirect damage. If we are still found responsible, the total is limited to what you paid us for the app in the last 12 months. Nothing here limits rights or responsibility that the law does not allow us to limit.</p>
+<h2>Ending</h2>
+<p>You can stop at any time by deleting your account and the app. We may stop shared projects or an account that breaks these terms, puts others at risk, or if we end the service. If we end the service, we will try to tell you in time to save your work.</p>
+<h2>Changes</h2>
+<p>If we change these terms in an important way, the app asks you to agree again before you continue.</p>
+<h2>Law and contact</h2>
+<p>The law of Pakistan applies, together with the consumer rights of the place where you live. Questions: mydedsec.ctos@gmail.com.</p></div></main></body></html>
